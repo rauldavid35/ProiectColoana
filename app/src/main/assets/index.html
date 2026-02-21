@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.3.0/model-viewer.min.js"></script>
+    <style>
+        body { margin: 0; background-color: transparent; overflow: hidden; }
+        model-viewer {
+            width: 100vw; height: 100vh;
+            background-color: transparent; /* Transparent sa se vada camera */
+            --poster-color: transparent;
+        }
+    </style>
+</head>
+<body>
+<model-viewer
+        src="coloana.glb"
+        camera-controls
+        auto-rotate
+        shadow-intensity="1"
+        exposure="1.2"
+        disable-zoom>
+</model-viewer>
+</body>
+</html>
